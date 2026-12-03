@@ -931,5 +931,27 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "miru",
+    "name": "Miru Wallet",
+    "image": "https://app.miru.my/assets/brand/miru-288.png",
+    "about_url": "https://miru.my",
+    "universal_url": "https://app.miru.my/ton-connect",
+    "deepLink": "miru-tc://",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://connect.ton.org/bridge"
+      }
+    ],
+    "platforms": ["android"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
