@@ -931,5 +931,31 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "orbiton",
+    "name": "Orbiton Wallet",
+    "image": "https://windmil.tech/assets/orbiton-288.png",
+    "about_url": "https://windmil.tech/",
+    "universal_url": "https://windmil.tech/ton-connect",
+    "deepLink": "orbiton-tc://",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://windmil.tech/bridge"
+      }
+    ],
+    "platforms": ["ios", "android"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      },
+      {
+        "name": "SignData",
+        "types": ["text", "binary", "cell"]
+      }
+    ]
   }
 ]
