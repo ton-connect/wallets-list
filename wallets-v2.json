@@ -931,5 +931,27 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "llwallet",
+    "name": "LL Wallet",
+    "image": "https://wallet.laisland.app/tonconnect-icon.png",
+    "about_url": "https://wallet.laisland.app",
+    "universal_url": "https://wallet.laisland.app/tc",
+    "deepLink": "llwallet://tc",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": ["android"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
