@@ -931,5 +931,27 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "fearless-macos",
+    "name": "Fearless Wallet for Mac",
+    "image": "https://raw.githubusercontent.com/ton-connect/wallets-list/main/assets/fearless_macos.png",
+    "about_url": "https://fearlesswallet.io",
+    "universal_url": "https://fearlesswallet.io/ton-connect/mac/",
+    "deepLink": "fearless-tc://",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": ["macos"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 1,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
