@@ -969,7 +969,7 @@
         "url": "https://bridge.tonapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": ["ios", "android", "macos"],
     "features": [
       {
         "name": "SendTransaction",
