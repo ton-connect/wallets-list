@@ -931,5 +931,26 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "solportal",
+    "name": "SolPortal",
+    "image": "https://app.solportalwallet.com/icons/tonconnect-288.png",
+    "about_url": "https://solportalwallet.com",
+    "universal_url": "https://t.me/SolPortalWalletbot",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://connect.ton.org/bridge"
+      }
+    ],
+    "platforms": ["ios"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
