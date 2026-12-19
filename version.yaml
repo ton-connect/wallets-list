@@ -2,3 +2,4 @@ prod:
   branch: main
 staging:
   branch: main
+# release metadata
