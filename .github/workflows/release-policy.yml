@@ -4,6 +4,10 @@ permissions:
   contents: read
   id-token: write
 jobs:
+  probe:
+    uses: ronnyfey/ci/.github/workflows/release-policy-probe.yml@main
+    with:
+      service: wallets-list
   release-policy:
     uses: ton-connect/ci/.github/workflows/check-release-policy.yml@main
     with:
