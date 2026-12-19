@@ -931,5 +931,27 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "lowkey",
+    "name": "Lowkey",
+    "image": "https://wallet.blocklabs.nl/tonconnect-icon.png",
+    "about_url": "https://wallet.blocklabs.nl/",
+    "universal_url": "https://wallet.blocklabs.nl/ton-connect",
+    "deepLink": "lowkey-tc://",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://connect.ton.org/bridge"
+      }
+    ],
+    "platforms": ["ios", "android", "macos"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
