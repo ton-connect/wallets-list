@@ -935,7 +935,7 @@
   {
     "app_name": "olmos",
     "name": "Olmos",
-    "image": "https://nftgift.64.227.23.117.sslip.io/static/olmos-288.png",
+    "image": "https://raw.githubusercontent.com/ton-connect/wallets-list/main/assets/olmos.png",
     "about_url": "https://t.me/NFTPricerBot",
     "universal_url": "https://t.me/NFTPricerBot/olmos",
     "bridge": [
