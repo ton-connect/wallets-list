@@ -944,7 +944,7 @@
         "url": "https://bridge.tonapi.io/bridge"
       }
     ],
-    "platforms": ["ios", "android", "macos", "windows", "linux"],
+    "platforms": ["ios"],
     "features": [
       {
         "name": "SendTransaction",
@@ -953,7 +953,7 @@
       },
       {
         "name": "SignData",
-        "types": ["text", "binary"]
+        "types": ["text", "binary", "cell"]
       }
     ]
   }
