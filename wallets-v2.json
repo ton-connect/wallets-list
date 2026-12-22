@@ -931,5 +931,30 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "olmos",
+    "name": "Olmos",
+    "image": "https://raw.githubusercontent.com/ton-connect/wallets-list/main/assets/olmos.png",
+    "about_url": "https://t.me/NFTPricerBot",
+    "universal_url": "https://t.me/NFTPricerBot/olmos",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": ["ios"],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 255,
+        "extraCurrencySupported": false
+      },
+      {
+        "name": "SignData",
+        "types": ["text", "binary", "cell"]
+      }
+    ]
   }
 ]
