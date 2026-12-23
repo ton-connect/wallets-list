@@ -931,5 +931,32 @@
         "types": ["text", "binary", "cell"]
       }
     ]
+  },
+  {
+    "app_name": "oxwallet",
+    "name": "OxWallet",
+    "image": "https://oxwallet.app/tma/tonconnect-icon-288.png",
+    "about_url": "https://oxwallet.app",
+    "universal_url": "https://t.me/OxWalletAppBot/wallet",
+    "bridge": [
+      {
+        "type": "sse",
+        "url": "https://bridge.tonapi.io/bridge"
+      }
+    ],
+    "platforms": [
+      "ios",
+      "android",
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "features": [
+      {
+        "name": "SendTransaction",
+        "maxMessages": 4,
+        "extraCurrencySupported": false
+      }
+    ]
   }
 ]
